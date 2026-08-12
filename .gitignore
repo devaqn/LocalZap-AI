@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+whatsapp-sessions/
+data/
+coverage/
+.DS_Store
